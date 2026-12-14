@@ -1,0 +1,13 @@
+.env
+.git
+__pycache__
+*.pyc
+.venv
+
+.env.*
+!.env.example
+*.log
+*.dump
+*.sql
+*.pem
+*.key
